@@ -1,12 +1,12 @@
 {
   "contract": "reg-projection",
   "contract_version": "1.1.0",
-  "generated_at": "2026-11-24T15:17:36+00:00",
+  "generated_at": "2026-11-25T00:21:36+00:00",
   "source": {
     "repository": "https://github.com/skiredj-prog/reg-conformance",
-    "commit": "78dca34c3e65e1ac51c74f3d2a2cfbfa0371e801",
-    "commit_date": "2026-11-24T15:13:45+00:00",
-    "exact_tag": null,
+    "commit": "e44c7d5c46d216207400843ab4e063e1d4a587f6",
+    "commit_date": "2026-11-25T00:11:38+00:00",
+    "exact_tag": "v0.7.1",
     "catalog_version": "1.1.0",
     "rules_version": "1.0.0",
     "capabilities_version": "1.2.0",
@@ -7128,5 +7128,5 @@
       }
     ]
   },
-  "content_sha256": "a50f8f919af70d6f234a0bbc14ae40e4f3019e846a20f2e850ebbfac7c806bed"
+  "content_sha256": "bb10051dcfee82f06719d31b246f8d6e940f09760f110c3590ef165994879ab4"
 }
