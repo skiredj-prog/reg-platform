@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/skiredj-prog/reg-conformance",
-  "commit": "20016d271ce1d5420260116f8323aba707ad5dde",
-  "tag": "v0.7.0",
+  "commit": "e44c7d5c46d216207400843ab4e063e1d4a587f6",
+  "tag": "v0.7.1",
   "note": "Bump commit (and tag, when the commit carries one), run ./run_all.sh, and commit the new projection together. Nothing else moves the data."
 }
